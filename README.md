@@ -1,6 +1,12 @@
 # 👋 Hi, This is Minghao LI (Suleynan Aiur 😊 also)
 
 <p>
+  <a href="https://github.com/SuleynanAuir">
+    <img alt="GitHub Star ❤️" src="https://img.shields.io/github/stars/SuleynanAuir?style=flat&logo=github&logoColor=white&label=GitHub%20Star%20%E2%9D%A4%EF%B8%8F&color=eab308">
+  </a>
+  <a href="https://github.com/SuleynanAuir#year-list-container">
+    <img alt="Total Contribution: 1.74 K" src="https://img.shields.io/badge/Contribution-1.74%20K-8b5cf6?style=flat&logo=github&logoColor=white" title="Total contributions: 1.74 K">
+  </a>
   <a href="https://github.com/SuleynanAuir?tab=repositories">
     <img alt="Repositories" src="https://img.shields.io/badge/All%20Repositories-View-22c55e?style=flat&logo=github&logoColor=white">
   </a>
@@ -21,7 +27,7 @@
 </p>
 
 
-## 🎉 GitHub Project：Wellcome to Fork and Star... Let's build 🤗
+<!-- ## 🎉 GitHub Project：Wellcome to Fork and Star... Let's build 🤗 -->
 
 <!-- <p align="center">
   <img src="assets/page/proj0.png" alt="NEXUS project" width="100%"><br>
@@ -53,7 +59,7 @@
 - **🇨🇳 Beijing Zhongguancun Artificial Intelligence Research Institute (Zhongguancun Academic Institute) | Specialized Agent Algorithm Research for ASC | 2026**<br>
   Conducted specialized Agent algorithm research for ASC, focusing on temporal model simulation and data-efficient few-shot learning for intelligent analysis and decision-making in vertical domains.
 
-- **🇬🇧 VIOOH (UK) | Agentic Transformation of Advertising Search & Recommendation Algorithms / Automation Tooling | 2026**<br>
+- **🇬🇧 VIOOH (UK) | Agentic Transformation of Advertising Search & Recommendation Algorithms | 2026**<br>
   Advanced the Agentic transformation of advertising search and recommendation workflows and contributed to automation tools that improve algorithm development, validation, and delivery efficiency.
   
 - **NEXUS Community | Initiator & Maintainer | 2025**<br>
