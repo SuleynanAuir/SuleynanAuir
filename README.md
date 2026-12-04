@@ -18,6 +18,7 @@
 <!-- - Project: [Repositories](https://github.com/SuleynanAuir?tab=repositories) -->
 - Email 1 🇨🇳 ZhongGuanCun Artificial Intelligence Institution (National-Lab): [l-lmh@zgci.ac.cn](l-lmh@zgci.ac.cn)
 - Email 2 🇬🇧 VIOOH-DOOH (PDOOH-SSP): [li.minghao@viooh.com](li.minghao@viooh.com)
+- AgenticAI-OpenLab 🧑‍🎓 (Founder): [AgenticAI-OpenLab](https://suleynanauir.github.io/AgenticAI-OpenLab/)
 <p align="center">
   <b>🧑‍💻 AI Engineering • Agentic / Computer Vision / NLP、LLMs / Multimodals /  Welcome to Star + Folk 👏 </b><br/>
 </p>
