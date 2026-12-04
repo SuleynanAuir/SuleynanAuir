@@ -20,7 +20,7 @@
 - Email 2 🇬🇧 VIOOH-DOOH (PDOOH-SSP): [li.minghao@viooh.com](li.minghao@viooh.com)
 - AgenticAI-OpenLab 🧑‍🎓 (Founder): [AgenticAI-OpenLab](https://suleynanauir.github.io/AgenticAI-OpenLab/)
 <p align="center">
-  <b>🧑‍💻 AI Engineering • Agentic / Computer Vision / NLP、LLMs / Multimodals /  Welcome to Star + Folk 👏 </b><br/>
+  <b>🧑‍💻 AI Engineering • Agentic / Computer Vision / NLP、LLMs / Multimodals 👏 </b><br/>
 </p>
 
 <p align="center">
