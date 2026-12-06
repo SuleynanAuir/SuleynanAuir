@@ -26,8 +26,8 @@
 <p align="center">
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SuleynanAuir&amp;theme=github&amp;v=2"
-    width="750"
-    height="250"
+    width="650"
+    height="200"
     alt="GitHub profile summary"
   />
 </p>
