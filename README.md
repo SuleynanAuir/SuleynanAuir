@@ -5,7 +5,7 @@
     <img alt="GitHub Star ❤️" src="https://img.shields.io/github/stars/SuleynanAuir?style=flat&logo=github&logoColor=white&label=GitHub%20Star%20%E2%9D%A4%EF%B8%8F&color=eab308&v=20261203" title="Total stars across all public repositories">
   </a>
   <a href="https://github.com/SuleynanAuir#year-list-container">
-    <img alt="Total Contribution: 1760+" src="https://img.shields.io/badge/Contribution-1760+%20K-8b5cf6?style=flat&logo=github&logoColor=white" title="Total contributions: 1760+">
+    <img alt="Total Contribution: 2110+" src="https://img.shields.io/badge/Contribution-2110+%20K-8b5cf6?style=flat&logo=github&logoColor=white" title="Total contributions: 2110+">
   </a>
   <a href="https://github.com/SuleynanAuir?tab=repositories">
     <img alt="Repositories" src="https://img.shields.io/badge/All%20Repositories-View-22c55e?style=flat&logo=github&logoColor=white">
